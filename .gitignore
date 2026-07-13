@@ -1,0 +1,4 @@
+*.o
+*.exe
+smart_locker
+.DS_Store
